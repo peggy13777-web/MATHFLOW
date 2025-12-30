@@ -1,0 +1,9 @@
+
+{
+  "name": "MathFlow AI 私教",
+  "description": "基于启发式教学法的数学交互助教。实时追踪做题过程、识别思考瓶颈，通过引导式提问帮助学生掌握解题思维而非死记硬背答案。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
